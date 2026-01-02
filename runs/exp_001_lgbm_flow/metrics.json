@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.8701887194796887,
+  "macro_f1": 0.8528528637521154,
+  "weighted_f1": 0.8689246373548306,
+  "best_iteration": 85,
+  "num_classes": 14
+}

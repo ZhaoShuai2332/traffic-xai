@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.7018294639991441,
+  "macro_f1": 0.6767375084262512,
+  "weighted_f1": 0.6865426256266774,
+  "num_classes": 11,
+  "classes": [
+    "CHAT",
+    "FT",
+    "MAIL",
+    "STREAMING",
+    "VOIP",
+    "VPN-CHAT",
+    "VPN-FT",
+    "VPN-MAIL",
+    "VPN-P2P",
+    "VPN-STREAMING",
+    "VPN-VOIP"
+  ]
+}

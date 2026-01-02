@@ -1,0 +1,43 @@
+{
+  "num_samples_analyzed": 2000,
+  "num_features": 23,
+  "num_classes": 14,
+  "class_names": [
+    "BROWSING",
+    "CHAT",
+    "FT",
+    "MAIL",
+    "P2P",
+    "STREAMING",
+    "VOIP",
+    "VPN-BROWSING",
+    "VPN-CHAT",
+    "VPN-FT",
+    "VPN-MAIL",
+    "VPN-P2P",
+    "VPN-STREAMING",
+    "VPN-VOIP"
+  ],
+  "top_5_global_features": [
+    [
+      "flowBytesPerSecond",
+      0.2991132720358348
+    ],
+    [
+      "duration",
+      0.2604731106849654
+    ],
+    [
+      "min_flowiat",
+      0.2532707823749271
+    ],
+    [
+      "total_biat",
+      0.20034835569280607
+    ],
+    [
+      "total_fiat",
+      0.18229925428493904
+    ]
+  ]
+}
